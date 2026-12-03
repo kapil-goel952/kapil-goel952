@@ -21,51 +21,60 @@
 ## 👨‍💻 About Me
 
 - 🐍 Comfortable working with **Python**.
-- 🐧 Interested in **Linux, Bash, and operating-system concepts**.
+- 🐧 Comfortable working with **Linux and Bash**.
 - 🌐 Currently learning **JavaScript, React, and backend development**.
-- ⚙️ Exploring **C++ and desktop application development**.
-- 🚀 I enjoy building practical projects and learning through experimentation.
+- ⚙️ Learning **C++** and experimenting with desktop applications.
+- 🚀 Interested in exploring different areas of software development through practical projects.
 
 I believe the best way to learn programming is to **build, break, debug, and build again.**
 
 ## 🛠️ Technologies & Tools
 
-**Comfortable with**
+**Languages and fundamentals**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,linux,bash" />
+  <img src="https://skillicons.dev/icons?i=python,html,css,js,cpp,bash" alt="Python, HTML, CSS, JavaScript, C++ and Bash" />
 </p>
 
-**Currently learning**
+**Web and application development**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,react,nodejs,express,mongodb,cpp" />
+  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,nodejs,express,mongodb,ts,reactivex" alt="React, Vite, Tailwind, Node.js, Express, MongoDB and TypeScript" />
 </p>
 
-**Also explored in projects**
+**AI, data and integrations**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vite,tailwind,firebase,pytorch,cmake" />
+  <img src="https://skillicons.dev/icons?i=pytorch,firebase,openai,python" alt="PyTorch, Firebase and OpenAI" />
 </p>
+
+**Systems, platforms and tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,git,github,cmake,cpp,androidstudio" alt="Linux, Git, GitHub, CMake and C++" />
+</p>
+
+**Also used or explored in projects:** TorchVision, FastAPI, Gradio, Streamlit, Gemini API, React Native, Expo, Leaflet, Axios, Debian Live / live-build, SDL2, Dear ImGui, GLFW, MongoDB / Mongoose.
+
+*These are technologies I've used or explored in projects. The list is not a claim of professional expertise in every tool; my current comfort levels are Python and Linux/Bash, while I'm learning JavaScript, React, backend development, and C++.*
 
 ## 🚀 Featured Projects
 
 | Project | Description |
 |---|---|
-| [Portfolio](https://github.com/kapil-goel952/Portfolio) | React portfolio with responsive layouts and animated transitions. |
-| [GharSeva](https://github.com/kapil-goel952/Online-Hiring) | Full-stack service application using React, Express, and MongoDB. Work in progress. |
-| [KapilOS](https://github.com/kapil-goel952/KapilOS) | Experimental C++ desktop-shell application using SDL2 and Dear ImGui. |
-| [Build-LFS](https://github.com/kapil-goel952/Build-LFS) | Bootable Debian-based Linux live ISO assembled with Debian Live tools. |
-| [Notes Assistance AI](https://github.com/kapil-goel952/Notes-Assistance-AI) | Streamlit notes application integrating Firebase and Gemini. |
-| [Cat-Dog-AI](https://github.com/kapil-goel952/Cat-Dog-AI) | Cat and dog image classification using PyTorch and ResNet18. |
+| [Portfolio](https://github.com/kapil-goel952/Portfolio) | React portfolio with responsive layouts, animated transitions, and a project archive. |
+| [GharSeva](https://github.com/kapil-goel952/Online-Hiring) | Service-oriented web application using React, Express, and MongoDB. Work in progress. |
+| [KapilOS](https://github.com/kapil-goel952/KapilOS) | Experimental C++ desktop-shell application using SDL2 and Dear ImGui; not a standalone operating system. |
+| [Build-LFS](https://github.com/kapil-goel952/Build-LFS) | Bootable Debian-based Linux live ISO assembled with Debian Live tools and shell scripts. |
+| [Notes Assistance AI](https://github.com/kapil-goel952/Notes-Assistance-AI) | Streamlit notes application integrating Firebase Authentication, Firestore, and Gemini. |
+| [Cat-Dog-AI](https://github.com/kapil-goel952/Cat-Dog-AI) | Cat and dog image classification project using PyTorch and ResNet18. |
 
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=kapil-goel952&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kapil-goel952&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+<img height="165" src="./profile/stats.svg" alt="GitHub statistics" />
+<img height="165" src="./profile/top-langs.svg" alt="Most used languages" />
 
 <img src="https://streak-stats.demolab.com?user=kapil-goel952&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
@@ -73,7 +82,7 @@ I believe the best way to learn programming is to **build, break, debug, and bui
 
 ## 🌱 Currently
 
-Learning new concepts, improving my existing projects, and experimenting with technologies across software development.
+Learning new concepts, improving existing projects, and experimenting with technologies across software development.
 
 **Still learning. Always building.**
 
