@@ -39,22 +39,35 @@ I believe the best way to learn programming is to **build, break, debug, and bui
 **Web and application development**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,nodejs,express,mongodb,ts,reactivex" alt="React, Vite, Tailwind, Node.js, Express, MongoDB and TypeScript" />
+  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,nodejs,express,mongodb,ts" alt="React, Vite, Tailwind CSS, Node.js, Express, MongoDB and TypeScript" />
 </p>
 
 **AI, data and integrations**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=pytorch,firebase,openai,python" alt="PyTorch, Firebase and OpenAI" />
+  <img src="https://skillicons.dev/icons?i=pytorch,firebase" alt="PyTorch and Firebase" />
+  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Gradio-F97316?style=for-the-badge&logo=gradio&logoColor=white" alt="Gradio" />
 </p>
 
 **Systems, platforms and tools**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=linux,git,github,cmake,cpp,androidstudio" alt="Linux, Git, GitHub, CMake and C++" />
+  <img src="https://skillicons.dev/icons?i=linux,git,github,cmake" alt="Linux, Git, GitHub and CMake" />
+  <img src="https://img.shields.io/badge/Debian_Live-A81D33?style=for-the-badge&logo=debian&logoColor=white" alt="Debian Live" />
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
+  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
+  <img src="https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white" alt="Leaflet" />
+  <img src="https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white" alt="Axios" />
+  <img src="https://img.shields.io/badge/SDL2-1C1C1C?style=for-the-badge" alt="SDL2" />
+  <img src="https://img.shields.io/badge/Dear_ImGui-2C2C2C?style=for-the-badge" alt="Dear ImGui" />
+  <img src="https://img.shields.io/badge/GLFW-333333?style=for-the-badge" alt="GLFW" />
 </p>
 
-**Also used or explored in projects:** TorchVision, FastAPI, Gradio, Streamlit, Gemini API, React Native, Expo, Leaflet, Axios, Debian Live / live-build, SDL2, Dear ImGui, GLFW, MongoDB / Mongoose.
+**Additional project libraries:** TorchVision, Mongoose.
 
 *These are technologies I've used or explored in projects. The list is not a claim of professional expertise in every tool; my current comfort levels are Python and Linux/Bash, while I'm learning JavaScript, React, backend development, and C++.*
 
