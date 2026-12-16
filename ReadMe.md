@@ -82,16 +82,34 @@ I believe the best way to learn programming is to **build, break, debug, and bui
 | [Notes Assistance AI](https://github.com/kapil-goel952/Notes-Assistance-AI) | Streamlit notes application integrating Firebase Authentication, Firestore, and Gemini. |
 | [Cat-Dog-AI](https://github.com/kapil-goel952/Cat-Dog-AI) | Cat and dog image classification project using PyTorch and ResNet18. |
 
-## 📊 GitHub Statistics
+## 📊 GitHub Statistics & Activity
 
 <div align="center">
 
-<img height="165" src="./profile/stats.svg" alt="GitHub statistics" />
-<img height="165" src="./profile/top-langs.svg" alt="Most used languages" />
+<a href="https://github.com/kapil-goel952">
+  <img height="165" src="./profile/stats.svg" alt="GitHub statistics" />
+</a>
 
-<img src="https://streak-stats.demolab.com?user=kapil-goel952&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+<a href="https://github.com/kapil-goel952">
+  <img height="165" src="./profile/top-langs.svg" alt="Most used programming languages" />
+</a>
+
+<br/>
+
+<a href="https://git.io/streak-stats">
+  <img
+    src="https://streak-stats.demolab.com/?user=kapil-goel952&theme=tokyonight&hide_border=true&timezone=Asia%2FKolkata&locale=en"
+    alt="GitHub contribution streak in India Standard Time"
+  />
+</a>
+
+<br/>
+
+[View my GitHub contribution calendar](https://github.com/kapil-goel952)
 
 </div>
+
+*Statistics and streaks are generated from GitHub activity. The streak card uses the Asia/Kolkata timezone. Figures may take time to reflect newly recorded contributions.*
 
 ## 🌱 Currently
 
